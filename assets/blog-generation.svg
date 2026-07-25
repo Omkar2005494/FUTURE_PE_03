@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350">
+  <rect width="900" height="350" fill="#0D1117"/>
+  
+  <path d="M100,175 L800,175" fill="none" stroke="#30363D" stroke-width="4"/>
+  
+  <!-- Stages -->
+  <g font-family="Arial" text-anchor="middle">
+    <!-- Stage 1 -->
+    <circle cx="150" cy="175" r="25" fill="#161B22" stroke="#6C63FF" stroke-width="4"/>
+    <text x="150" y="130" font-size="16" font-weight="bold" fill="#FFFFFF">1. Research</text>
+    <text x="150" y="230" font-size="12" fill="#8B949E">Keywords</text>
+    <text x="150" y="250" font-size="12" fill="#8B949E">Search Intent</text>
+
+    <!-- Stage 2 -->
+    <circle cx="300" cy="175" r="25" fill="#161B22" stroke="#FF6584" stroke-width="4"/>
+    <text x="300" y="130" font-size="16" font-weight="bold" fill="#FFFFFF">2. Structure</text>
+    <text x="300" y="230" font-size="12" fill="#8B949E">Outline</text>
+    <text x="300" y="250" font-size="12" fill="#8B949E">Headings</text>
+
+    <!-- Stage 3 -->
+    <circle cx="450" cy="175" r="25" fill="#161B22" stroke="#00D2FF" stroke-width="4"/>
+    <text x="450" y="130" font-size="16" font-weight="bold" fill="#FFFFFF">3. Draft</text>
+    <text x="450" y="230" font-size="12" fill="#8B949E">AI Generation</text>
+    <text x="450" y="250" font-size="12" fill="#8B949E">Long-form</text>
+
+    <!-- Stage 4 -->
+    <circle cx="600" cy="175" r="25" fill="#161B22" stroke="#D29922" stroke-width="4"/>
+    <text x="600" y="130" font-size="16" font-weight="bold" fill="#FFFFFF">4. Optimize</text>
+    <text x="600" y="230" font-size="12" fill="#8B949E">SEO &amp; Links</text>
+    <text x="600" y="250" font-size="12" fill="#8B949E">Local &amp; CTA</text>
+
+    <!-- Stage 5 -->
+    <circle cx="750" cy="175" r="25" fill="#161B22" stroke="#3FB950" stroke-width="4"/>
+    <text x="750" y="130" font-size="16" font-weight="bold" fill="#FFFFFF">5. Publish</text>
+    <text x="750" y="230" font-size="12" fill="#8B949E">Final Pack</text>
+    <text x="750" y="250" font-size="12" fill="#8B949E">Schema</text>
+  </g>
+</svg>

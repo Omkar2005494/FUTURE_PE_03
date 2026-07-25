@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#0D1117"/>
+  
+  <!-- Axes -->
+  <line x1="400" y1="50" x2="400" y2="350" stroke="#30363D" stroke-width="4"/>
+  <line x1="50" y1="200" x2="750" y2="200" stroke="#30363D" stroke-width="4"/>
+  
+  <!-- Quadrants -->
+  <!-- Informational (Top-Left) -->
+  <rect x="60" y="60" width="330" height="130" fill="#161B22" rx="10"/>
+  <text x="225" y="100" font-family="Arial" font-size="20" font-weight="bold" fill="#00D2FF" text-anchor="middle">Informational</text>
+  <text x="225" y="130" font-family="Arial" font-size="14" fill="#8B949E" text-anchor="middle">"How to choose a birthday cake"</text>
+  <text x="225" y="150" font-family="Arial" font-size="14" fill="#8B949E" text-anchor="middle">"Cake flavors guide"</text>
+
+  <!-- Navigational (Top-Right) -->
+  <rect x="410" y="60" width="330" height="130" fill="#161B22" rx="10"/>
+  <text x="575" y="100" font-family="Arial" font-size="20" font-weight="bold" fill="#6C63FF" text-anchor="middle">Navigational</text>
+  <text x="575" y="130" font-family="Arial" font-size="14" fill="#8B949E" text-anchor="middle">"Frost &amp; Flour Gadag"</text>
+  <text x="575" y="150" font-family="Arial" font-size="14" fill="#8B949E" text-anchor="middle">"Frost and flour menu"</text>
+
+  <!-- Commercial (Bottom-Left) -->
+  <rect x="60" y="210" width="330" height="130" fill="#161B22" rx="10"/>
+  <text x="225" y="250" font-family="Arial" font-size="20" font-weight="bold" fill="#D29922" text-anchor="middle">Commercial</text>
+  <text x="225" y="280" font-family="Arial" font-size="14" fill="#8B949E" text-anchor="middle">"Best custom cakes in Gadag"</text>
+  <text x="225" y="300" font-family="Arial" font-size="14" fill="#8B949E" text-anchor="middle">"Top bakeries near me"</text>
+
+  <!-- Transactional (Bottom-Right) -->
+  <rect x="410" y="210" width="330" height="130" fill="#161B22" rx="10"/>
+  <text x="575" y="250" font-family="Arial" font-size="20" font-weight="bold" fill="#3FB950" text-anchor="middle">Transactional</text>
+  <text x="575" y="280" font-family="Arial" font-size="14" fill="#8B949E" text-anchor="middle">"Order birthday cake online"</text>
+  <text x="575" y="300" font-family="Arial" font-size="14" fill="#8B949E" text-anchor="middle">"Buy bento cake Gadag"</text>
+</svg>

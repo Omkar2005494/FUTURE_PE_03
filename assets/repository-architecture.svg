@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <rect width="900" height="500" fill="#0D1117"/>
+  
+  <!-- Lines -->
+  <path d="M150,250 L250,250" fill="none" stroke="#30363D" stroke-width="2"/>
+  <path d="M250,60 L250,440" fill="none" stroke="#30363D" stroke-width="2"/>
+  <path d="M250,60 L350,60 M250,120 L350,120 M250,180 L350,180 M250,240 L350,240 M250,300 L350,300 M250,360 L350,360 M250,420 L350,420 M250,480 L350,480" fill="none" stroke="#30363D" stroke-width="2"/>
+  
+  <!-- Sub-lines -->
+  <path d="M470,60 L500,60 M500,40 L500,80 M500,40 L520,40 M500,80 L520,80" fill="none" stroke="#30363D" stroke-width="1.5"/>
+  <path d="M470,120 L500,120 M500,100 L500,140 M500,100 L520,100 M500,140 L520,140" fill="none" stroke="#30363D" stroke-width="1.5"/>
+  <path d="M470,180 L500,180 M500,160 L500,200 M500,160 L520,160 M500,200 L520,200" fill="none" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Root -->
+  <rect x="20" y="225" width="130" height="50" fill="#161B22" stroke="#6C63FF" stroke-width="2" rx="5"/>
+  <text x="85" y="255" font-family="Arial" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FUTURE_PE_03</text>
+  
+  <!-- Folders -->
+  <g font-family="Arial" font-size="14" font-weight="bold" fill="#00D2FF">
+    <rect x="350" y="40" width="120" height="40" fill="#161B22" stroke="#30363D" stroke-width="1" rx="5"/>
+    <text x="360" y="65">📁 prompts/</text>
+    
+    <rect x="350" y="100" width="120" height="40" fill="#161B22" stroke="#30363D" stroke-width="1" rx="5"/>
+    <text x="360" y="125">📁 docs/</text>
+    
+    <rect x="350" y="160" width="120" height="40" fill="#161B22" stroke="#30363D" stroke-width="1" rx="5"/>
+    <text x="360" y="185">📁 outputs/</text>
+    
+    <rect x="350" y="220" width="120" height="40" fill="#161B22" stroke="#30363D" stroke-width="1" rx="5"/>
+    <text x="360" y="245">📁 examples/</text>
+    
+    <rect x="350" y="280" width="120" height="40" fill="#161B22" stroke="#30363D" stroke-width="1" rx="5"/>
+    <text x="360" y="305">📁 assets/</text>
+    
+    <rect x="350" y="340" width="120" height="40" fill="#161B22" stroke="#30363D" stroke-width="1" rx="5"/>
+    <text x="360" y="365">📁 diagrams/</text>
+    
+    <rect x="350" y="400" width="120" height="40" fill="#161B22" stroke="#30363D" stroke-width="1" rx="5"/>
+    <text x="360" y="425">📁 .github/</text>
+    
+    <rect x="350" y="460" width="120" height="40" fill="#161B22" stroke="#30363D" stroke-width="1" rx="5"/>
+    <text x="360" y="485" fill="#FFFFFF">📄 README.md</text>
+  </g>
+  
+  <!-- Files -->
+  <g font-family="Arial" font-size="12" fill="#8B949E">
+    <text x="525" y="44">📄 01-strategy.md</text>
+    <text x="525" y="84">📄 02-keywords.md</text>
+    <text x="525" y="104">📄 strategy.md</text>
+    <text x="525" y="144">📄 methodology.md</text>
+    <text x="525" y="164">📄 blog-1.md</text>
+    <text x="525" y="204">📄 blog-2.md</text>
+  </g>
+</svg>

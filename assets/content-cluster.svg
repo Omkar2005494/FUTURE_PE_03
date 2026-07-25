@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0D1117"/>
+  
+  <!-- Connections -->
+  <g stroke="#30363D" stroke-width="3">
+    <!-- Hub to Spokes -->
+    <line x1="400" y1="300" x2="400" y2="100" />
+    <line x1="400" y1="300" x2="600" y2="150" />
+    <line x1="400" y1="300" x2="700" y2="300" />
+    <line x1="400" y1="300" x2="600" y2="450" />
+    <line x1="400" y1="300" x2="400" y2="500" />
+    <line x1="400" y1="300" x2="200" y2="450" />
+    <line x1="400" y1="300" x2="100" y2="300" />
+    <line x1="400" y1="300" x2="200" y2="150" />
+    
+    <!-- Cross links (dotted) -->
+    <path d="M600,150 Q650,225 700,300" fill="none" stroke-dasharray="5,5" stroke="#8B949E"/>
+    <path d="M200,450 Q300,500 400,500" fill="none" stroke-dasharray="5,5" stroke="#8B949E"/>
+    <path d="M100,300 Q150,225 200,150" fill="none" stroke-dasharray="5,5" stroke="#8B949E"/>
+  </g>
+  
+  <!-- Nodes -->
+  <!-- Spokes -->
+  <g fill="#161B22" stroke="#FF6584" stroke-width="2">
+    <circle cx="400" cy="100" r="45"/>
+    <circle cx="600" cy="150" r="45"/>
+    <circle cx="700" cy="300" r="45"/>
+    <circle cx="600" cy="450" r="45"/>
+    <circle cx="400" cy="500" r="45"/>
+    <circle cx="200" cy="450" r="45"/>
+    <circle cx="100" cy="300" r="45"/>
+    <circle cx="200" cy="150" r="45"/>
+  </g>
+  
+  <!-- Pillar -->
+  <circle cx="400" cy="300" r="80" fill="#161B22" stroke="#6C63FF" stroke-width="4"/>
+  
+  <!-- Labels -->
+  <g font-family="Arial" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <!-- Pillar -->
+    <text x="400" y="295" font-size="18">Custom</text>
+    <text x="400" y="315" font-size="18">Cakes Guide</text>
+    
+    <!-- Spokes -->
+    <text x="400" y="105">Birthday</text>
+    <text x="600" y="155">Anniversary</text>
+    <text x="700" y="305">Wedding</text>
+    <text x="600" y="455">Minimal</text>
+    <text x="400" y="505">Bento</text>
+    <text x="200" y="455">Custom</text>
+    <text x="100" y="305">Homemade</text>
+    <text x="200" y="155">Delivery</text>
+  </g>
+</svg>

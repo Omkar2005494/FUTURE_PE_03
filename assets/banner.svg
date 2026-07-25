@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6C63FF"/>
+      <stop offset="100%" stop-color="#FF6584"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  
+  <g opacity="0.15">
+    <circle cx="150" cy="150" r="120" fill="#0D1117"/>
+    <circle cx="1050" cy="50" r="180" fill="#0D1117"/>
+    <path d="M0,250 Q300,100 600,200 T1200,150" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <path d="M0,200 Q400,300 800,150 T1200,250" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  </g>
+  
+  <g stroke="#00D2FF" stroke-width="2" fill="#0D1117">
+    <circle cx="150" cy="150" r="8"/>
+    <circle cx="450" cy="80" r="6"/>
+    <circle cx="850" cy="220" r="10"/>
+    <circle cx="1050" cy="100" r="6"/>
+    <path d="M150,150 L450,80 L850,220 L1050,100" fill="none" stroke="#00D2FF" opacity="0.6"/>
+  </g>
+
+  <text x="600" y="145" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF" text-anchor="middle">AI SEO Blog Generator</text>
+  <text x="600" y="200" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#FFFFFF" text-anchor="middle" opacity="0.9">Content Cluster Generator for Business Websites</text>
+</svg>

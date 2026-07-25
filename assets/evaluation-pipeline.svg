@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350">
+  <rect width="800" height="350" fill="#0D1117"/>
+  
+  <!-- Pipeline Path -->
+  <path d="M50,175 L750,175" fill="none" stroke="#30363D" stroke-width="8"/>
+  
+  <!-- Input -->
+  <rect x="20" y="135" width="100" height="80" fill="#161B22" stroke="#8B949E" stroke-width="2" rx="5"/>
+  <text x="70" y="170" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">AI</text>
+  <text x="70" y="190" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Content</text>
+
+  <!-- Check 1: SEO -->
+  <circle cx="200" cy="175" r="40" fill="#161B22" stroke="#6C63FF" stroke-width="4"/>
+  <text x="200" y="180" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SEO</text>
+  <text x="200" y="100" font-family="Arial" font-size="12" fill="#8B949E" text-anchor="middle">Keywords, Meta</text>
+
+  <!-- Check 2: Readability -->
+  <circle cx="350" cy="175" r="40" fill="#161B22" stroke="#FF6584" stroke-width="4"/>
+  <text x="350" y="180" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Read</text>
+  <text x="350" y="270" font-family="Arial" font-size="12" fill="#8B949E" text-anchor="middle">Flesch Score</text>
+
+  <!-- Check 3: Accuracy -->
+  <circle cx="500" cy="175" r="40" fill="#161B22" stroke="#00D2FF" stroke-width="4"/>
+  <text x="500" y="180" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Fact</text>
+  <text x="500" y="100" font-family="Arial" font-size="12" fill="#8B949E" text-anchor="middle">Accuracy</text>
+
+  <!-- Check 4: Brand Voice -->
+  <circle cx="650" cy="175" r="40" fill="#161B22" stroke="#D29922" stroke-width="4"/>
+  <text x="650" y="180" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Voice</text>
+  <text x="650" y="270" font-family="Arial" font-size="12" fill="#8B949E" text-anchor="middle">Tone &amp; Style</text>
+
+  <!-- Output -->
+  <polygon points="730,150 780,175 730,200" fill="#3FB950"/>
+  <text x="750" y="140" font-family="Arial" font-size="14" font-weight="bold" fill="#3FB950" text-anchor="middle">Approved</text>
+  
+  <text x="400" y="40" font-family="Arial" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Quality Evaluation Pipeline</text>
+</svg>

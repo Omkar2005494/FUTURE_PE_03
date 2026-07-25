@@ -1,0 +1,7 @@
+* text=auto
+
+*.md text
+*.svg binary
+
+# Linguist settings
+*.md linguist-detectable=true
