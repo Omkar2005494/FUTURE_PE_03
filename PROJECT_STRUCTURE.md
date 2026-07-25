@@ -1,11 +1,9 @@
-# Project Structure
+# 📁 Project Structure
 
-This document outlines the complete organizational structure of the `FUTURE_PE_03` repository.
-
-## Directory Tree
+## 🌳 Complete Directory Tree
 
 ```text
-FUTURE_PE_03/
+.
 ├── .editorconfig
 ├── .gitattributes
 ├── .github/
@@ -92,32 +90,23 @@ FUTURE_PE_03/
     └── 13-final-seo-blog-pack-generator.md
 ```
 
-## Directory Reference
+## 📂 Directory Details
 
-| Directory | Contents | Description |
-|-----------|----------|-------------|
-| `.github/` | Issue templates, PR template, funding | GitHub repository configuration and community interaction templates. |
-| `assets/` | 10 SVG files | Professional visual assets (banner, logo, workflow diagrams, etc.) used across documentation. |
-| `diagrams/` | 10 Mermaid diagram files | GitHub-compatible architecture and workflow diagrams detailing the prompt logic and generation pipelines. |
-| `docs/` | 13 documentation guides | Educational guides on SEO, prompt engineering, content strategy, and framework evaluation. |
-| `examples/` | 3 usage examples | Quick start guide, Frost & Flour walkthrough, and custom business templates to help users get started rapidly. |
-| `outputs/` | 10 generated examples | Complete Frost & Flour case study outputs demonstrating the results from all prompts in the pipeline. |
-| `prompts/` | 13 modular prompts | The core prompt engineering toolkit designed to execute the 13-step SEO generation workflow. |
+| Directory | Count | Description |
+|---|---|---|
+| `.github/` | 4 | GitHub templates and configuration files |
+| `assets/` | 10 | SVG images and visual assets |
+| `diagrams/` | 10 | Mermaid diagram source files |
+| `docs/` | 13 | Comprehensive SEO and toolkit documentation |
+| `examples/` | 3 | Walkthroughs and templates |
+| `outputs/` | 10 | Case study outputs (Frost & Flour) |
+| `prompts/` | 13 | The core prompt library |
 
-## Key Root Files
+## 🔑 Key Files
 
 | File | Description |
-|------|-------------|
-| `.editorconfig` | Maintains consistent coding styles across various editors and IDEs. |
-| `.gitattributes` | Defines path-specific Git settings for the repository. |
-| `CHANGELOG.md` | Chronological record of all notable changes made to the project. |
-| `CITATION.cff` | Citation details for referencing the project in academic or technical work. |
-| `CODE_OF_CONDUCT.md` | Community guidelines and behavioral expectations for contributors. |
-| `CONTRIBUTING.md` | Detailed instructions on how to contribute to the repository. |
-| `FAQ.md` | Frequently asked questions regarding the prompt framework and its usage. |
-| `LICENSE` | The MIT License detailing the legal usage rights of this open-source project. |
-| `PROJECT_STRUCTURE.md` | This file; a comprehensive guide to the repository's directory layout and files. |
-| `README.md` | The flagship documentation file providing project overview, features, usage, and key links. |
-| `ROADMAP.md` | Future development plans, planned features, and upcoming optimizations. |
-| `SECURITY.md` | Security policy and instructions for reporting vulnerabilities safely. |
-| `SUPPORTED_MODELS.md` | Information on AI models tested and supported by this framework (GPT, Claude, Gemini, etc.). |
+|---|---|
+| `README.md` | Primary entry point and visual overview |
+| `PROJECT_STRUCTURE.md` | This file |
+| `SUPPORTED_MODELS.md` | LLM compatibility list |
+| `prompts/13-final-seo-blog-pack-generator.md` | Culmination of the prompt pipeline |

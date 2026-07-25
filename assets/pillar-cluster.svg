@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <style>
+      .hex-center { fill: #6C63FF; }
+      .hex-cluster { fill: #24283B; stroke: #FF6584; stroke-width: 2; }
+      .text-center { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #FFFFFF; text-anchor: middle; }
+      .text-cluster { font-family: Arial, sans-serif; font-size: 12px; fill: #FFFFFF; text-anchor: middle; }
+      .line-solid { stroke: #30363D; stroke-width: 3; }
+      .line-dashed { stroke: #00D4FF; stroke-width: 2; stroke-dasharray: 5,5; }
+    </style>
+    <!-- Hexagon path generator for center -->
+    <path id="hexLarge" d="M 0 -80 L 69 -40 L 69 40 L 0 80 L -69 40 L -69 -40 Z" />
+    <path id="hexSmall" d="M 0 -50 L 43 -25 L 43 25 L 0 50 L -43 25 L -43 -25 Z" />
+  </defs>
+
+  <rect width="800" height="500" fill="#1A1B26"/>
+  <text x="40" y="40" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Pillar-Cluster Content Model</text>
+
+  <g transform="translate(400, 250)">
+    <!-- Lines to center -->
+    <line x1="0" y1="0" x2="0" y2="-150" class="line-solid"/>
+    <line x1="0" y1="0" x2="106" y2="-106" class="line-solid"/>
+    <line x1="0" y1="0" x2="150" y2="0" class="line-solid"/>
+    <line x1="0" y1="0" x2="106" y2="106" class="line-solid"/>
+    <line x1="0" y1="0" x2="0" y2="150" class="line-solid"/>
+    <line x1="0" y1="0" x2="-106" y2="106" class="line-solid"/>
+    <line x1="0" y1="0" x2="-150" y2="0" class="line-solid"/>
+    <line x1="0" y1="0" x2="-106" y2="-106" class="line-solid"/>
+
+    <!-- Cross links -->
+    <path d="M 0 -150 A 150 150 0 0 1 106 -106 A 150 150 0 0 1 150 0 A 150 150 0 0 1 106 106 A 150 150 0 0 1 0 150 A 150 150 0 0 1 -106 106 A 150 150 0 0 1 -150 0 A 150 150 0 0 1 -106 -106 A 150 150 0 0 1 0 -150" fill="none" class="line-dashed"/>
+
+    <!-- Center Pillar -->
+    <use href="#hexLarge" class="hex-center"/>
+    <text x="0" y="-10" class="text-center">Complete Guide to</text>
+    <text x="0" y="10" class="text-center">Custom Cakes</text>
+    <text x="0" y="30" class="text-center">(Pillar)</text>
+
+    <!-- Clusters -->
+    <g transform="translate(0, -150)">
+      <use href="#hexSmall" class="hex-cluster"/>
+      <text x="0" y="5" class="text-cluster">Wedding Cakes</text>
+    </g>
+    <g transform="translate(106, -106)">
+      <use href="#hexSmall" class="hex-cluster"/>
+      <text x="0" y="5" class="text-cluster">Birthday Cakes</text>
+    </g>
+    <g transform="translate(150, 0)">
+      <use href="#hexSmall" class="hex-cluster"/>
+      <text x="0" y="5" class="text-cluster">Cupcakes</text>
+    </g>
+    <g transform="translate(106, 106)">
+      <use href="#hexSmall" class="hex-cluster"/>
+      <text x="0" y="5" class="text-cluster">Cake Flavors</text>
+    </g>
+    <g transform="translate(0, 150)">
+      <use href="#hexSmall" class="hex-cluster"/>
+      <text x="0" y="5" class="text-cluster">Pricing Guide</text>
+    </g>
+    <g transform="translate(-106, 106)">
+      <use href="#hexSmall" class="hex-cluster"/>
+      <text x="0" y="5" class="text-cluster">Delivery</text>
+    </g>
+    <g transform="translate(-150, 0)">
+      <use href="#hexSmall" class="hex-cluster"/>
+      <text x="0" y="5" class="text-cluster">Custom Designs</text>
+    </g>
+    <g transform="translate(-106, -106)">
+      <use href="#hexSmall" class="hex-cluster"/>
+      <text x="0" y="5" class="text-cluster">Allergies</text>
+    </g>
+  </g>
+</svg>

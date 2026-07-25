@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="100%" height="100%">
+  <defs>
+    <style>
+      .card-text { font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #FFFFFF; text-anchor: middle; }
+      .pin-text { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #FFFFFF; text-anchor: middle; }
+      .line { stroke: #00D4FF; stroke-width: 2; stroke-dasharray: 4,4; }
+      .ripple { fill: none; stroke: #FF6584; stroke-width: 1; opacity: 0.5; }
+    </style>
+  </defs>
+
+  <rect width="800" height="400" fill="#1A1B26"/>
+  <text x="40" y="40" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Local SEO Strategy</text>
+
+  <!-- Ripples -->
+  <circle cx="400" cy="200" r="60" class="ripple"/>
+  <circle cx="400" cy="200" r="100" class="ripple"/>
+  <circle cx="400" cy="200" r="140" class="ripple"/>
+  <circle cx="400" cy="200" r="180" class="ripple"/>
+
+  <!-- Lines -->
+  <line x1="400" y1="200" x2="200" y2="100" class="line"/>
+  <line x1="400" y1="200" x2="400" y2="70" class="line"/>
+  <line x1="400" y1="200" x2="600" y2="100" class="line"/>
+  <line x1="400" y1="200" x2="200" y2="300" class="line"/>
+  <line x1="400" y1="200" x2="400" y2="330" class="line"/>
+  <line x1="400" y1="200" x2="600" y2="300" class="line"/>
+
+  <!-- Cards -->
+  <rect x="140" y="80" width="120" height="40" rx="8" fill="#24283B" stroke="#6C63FF" stroke-width="2"/>
+  <text x="200" y="105" class="card-text">Google Profile</text>
+
+  <rect x="340" y="50" width="120" height="40" rx="8" fill="#24283B" stroke="#6C63FF" stroke-width="2"/>
+  <text x="400" y="75" class="card-text">NAP Consistency</text>
+
+  <rect x="540" y="80" width="120" height="40" rx="8" fill="#24283B" stroke="#6C63FF" stroke-width="2"/>
+  <text x="600" y="105" class="card-text">Local Keywords</text>
+
+  <rect x="140" y="280" width="120" height="40" rx="8" fill="#24283B" stroke="#6C63FF" stroke-width="2"/>
+  <text x="200" y="305" class="card-text">Citations</text>
+
+  <rect x="340" y="310" width="120" height="40" rx="8" fill="#24283B" stroke="#6C63FF" stroke-width="2"/>
+  <text x="400" y="335" class="card-text">Customer Reviews</text>
+
+  <rect x="540" y="280" width="120" height="40" rx="8" fill="#24283B" stroke="#6C63FF" stroke-width="2"/>
+  <text x="600" y="305" class="card-text">Schema Markup</text>
+
+  <!-- Center Pin -->
+  <path d="M 400 160 C 380 160 370 180 370 190 C 370 210 400 240 400 240 C 400 240 430 210 430 190 C 430 180 420 160 400 160 Z" fill="#FF6584"/>
+  <circle cx="400" cy="185" r="10" fill="#1A1B26"/>
+  <rect x="330" y="250" width="140" height="30" rx="15" fill="#6C63FF"/>
+  <text x="400" y="270" class="pin-text">Gadag, Karnataka</text>
+</svg>

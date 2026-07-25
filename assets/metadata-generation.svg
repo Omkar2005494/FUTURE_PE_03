@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="100%" height="100%">
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #FFFFFF; }
+      .label { font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #8B949E; }
+      .value { font-family: Arial, sans-serif; font-size: 14px; fill: #FFFFFF; }
+      .preview-title { font-family: Arial, sans-serif; font-size: 18px; fill: #1A0DAB; text-decoration: underline; }
+      .preview-url { font-family: Arial, sans-serif; font-size: 14px; fill: #006621; }
+      .preview-desc { font-family: Arial, sans-serif; font-size: 14px; fill: #545454; }
+      .arrow { fill: none; stroke: #30363D; stroke-width: 3; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#30363D" />
+    </marker>
+  </defs>
+
+  <rect width="800" height="350" fill="#1A1B26"/>
+  <text x="40" y="40" class="title">Metadata Generation Flow</text>
+
+  <!-- Input -->
+  <rect x="40" y="80" width="180" height="120" rx="8" fill="#24283B" stroke="#6C63FF" stroke-width="2"/>
+  <text x="60" y="110" class="title" fill="#6C63FF">Input</text>
+  <text x="60" y="140" class="value">Blog Post Content</text>
+  <text x="60" y="165" class="value">Target Keywords</text>
+
+  <!-- Process -->
+  <path d="M 230 140 L 270 140" class="arrow"/>
+  
+  <rect x="290" y="80" width="120" height="120" rx="60" fill="#24283B" stroke="#00D4FF" stroke-width="2"/>
+  <circle cx="350" cy="125" r="20" fill="none" stroke="#00D4FF" stroke-width="4" stroke-dasharray="8 4"/>
+  <circle cx="350" cy="125" r="8" fill="#00D4FF"/>
+  <text x="350" y="175" font-family="Arial, sans-serif" font-size="14" fill="#00D4FF" text-anchor="middle" font-weight="bold">AI Analysis</text>
+
+  <path d="M 420 140 L 460 140" class="arrow"/>
+
+  <!-- Output -->
+  <rect x="480" y="80" width="280" height="120" rx="8" fill="#24283B" stroke="#3FB950" stroke-width="2"/>
+  <text x="500" y="105" class="label">Meta Title (55 chars)</text>
+  <text x="500" y="125" class="value" fill="#3FB950">Custom Cakes in Gadag | Frost &amp; Flour</text>
+  <text x="500" y="155" class="label">Meta Description (152 chars)</text>
+  <text x="500" y="175" class="value" font-size="12">Order delicious custom cakes in Gadag for birthdays and weddings. Freshly baked by Frost &amp; Flour.</text>
+  
+  <!-- SERP Preview Mockup -->
+  <rect x="40" y="230" width="720" height="90" rx="8" fill="#FFFFFF"/>
+  <text x="60" y="255" class="preview-url">https://www.frostandflour.com › custom-cakes-gadag</text>
+  <text x="60" y="280" class="preview-title">Custom Cakes in Gadag | Frost &amp; Flour</text>
+  <text x="60" y="305" class="preview-desc">Order delicious custom cakes in Gadag for birthdays and weddings. Freshly baked by Frost &amp; Flour with local delivery options available.</text>
+
+</svg>

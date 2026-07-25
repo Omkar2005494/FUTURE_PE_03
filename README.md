@@ -1,94 +1,99 @@
 <a name="top"></a>
 
-# AI SEO Blog & Content Cluster Generator for Business Websites
-
 ![AI SEO Blog & Content Cluster Generator](assets/banner.svg)
 
-<p align="center">
-  <a href="https://github.com/Omkar2005494/FUTURE_PE_03/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/Omkar2005494/FUTURE_PE_03" alt="License: MIT">
-  </a>
-  <a href="https://github.com/Omkar2005494/FUTURE_PE_03/pulls">
-    <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen.svg" alt="PRs Welcome">
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Models-Agnostic-blue" alt="Model Agnostic">
-  </a>
-  <a href="https://github.com/Omkar2005494/FUTURE_PE_03/stargazers">
-    <img src="https://img.shields.io/github/stars/Omkar2005494/FUTURE_PE_03" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com/Omkar2005494/FUTURE_PE_03/issues">
-    <img src="https://img.shields.io/github/issues/Omkar2005494/FUTURE_PE_03" alt="GitHub Issues">
-  </a>
-</p>
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
-An advanced, model-agnostic prompt engineering framework designed to generate comprehensive, SEO-optimized content clusters and high-converting long-form blog posts for local businesses. This toolset leverages AI models like GPT-5.5, Claude Opus 4.6, Claude Sonnet 4.6, and Gemini 3.1 Pro to automate the entire SEO content lifecycle—from initial business analysis and keyword research to the final assembly of fully structured, localized, and intent-driven blog packs.
+> A professional prompt engineering toolkit that generates complete SEO-optimized blog packs for businesses using Large Language Models. Model-agnostic. Production-ready. Frost & Flour case study included.
 
-## 📋 Table of Contents
-- [✨ Features](#-features)
-- [🏗️ Architecture](#️-architecture)
-- [🧠 Prompt Engineering Overview](#-prompt-engineering-overview)
-- [📊 SEO Strategy](#-seo-strategy)
-- [📁 Repository Structure](#-repository-structure)
-- [🚀 Quick Start / Usage](#-quick-start--usage)
-- [📋 Prompt Library](#-prompt-library)
-- [📄 Example Output](#-example-output)
-- [📚 Documentation](#-documentation)
-- [🗺️ Roadmap](#️-roadmap)
-- [🤝 Contributing](#-contributing)
-- [📜 License](#-license)
-- [🙏 Acknowledgements](#-acknowledgements)
+---
+
+## Table of Contents
+1. [Features](#✨-features)
+2. [System Architecture](#🏗️-system-architecture)
+3. [Prompt Execution Flow](#🔄-prompt-execution-flow)
+4. [Prompt Engineering](#🧠-prompt-engineering)
+5. [SEO Strategy](#📊-seo-strategy)
+6. [Search Intent & Keywords](#🔍-search-intent--keywords)
+7. [Local SEO](#📍-local-seo)
+8. [Repository Structure](#📁-repository-structure)
+9. [Quick Start](#🚀-quick-start)
+10. [Prompt Library](#📋-prompt-library)
+11. [Example Outputs](#📄-example-outputs)
+12. [Documentation](#📚-documentation)
+13. [Visual Documentation](#📐-visual-documentation)
+14. [Supported Models](#🤖-supported-models)
+15. [Roadmap](#🗺️-roadmap)
+16. [Contributing](#🤝-contributing)
+17. [License](#📜-license)
+18. [Acknowledgements](#🙏-acknowledgements)
 
 ---
 
 ## ✨ Features
-
-- 🎯 **Intent-Driven Architecture:** Maps keywords and content to specific stages of the user journey.
-- 🔗 **Pillar-Cluster Strategy:** Automatically designs logical content clusters with optimized internal linking.
-- 🏪 **Hyper-Local SEO:** Tailors content, meta tags, and schema markup for localized search dominance.
-- 🧩 **Modular Prompt Chaining:** 13 highly specialized prompts that feed into one another for maximum output quality.
-- 🤖 **Model Agnostic:** Tested and optimized for the latest flagship AI models (GPT, Claude, Gemini).
-- 📊 **Comprehensive Business Analysis:** Extracts USPs, target audience demographics, and competitive advantages.
-- 📝 **Long-Form Generation:** Produces in-depth, structured blog posts ranging from 1500 to 2500+ words.
-- 🔍 **Advanced Keyword Research:** Identifies primary, secondary, and long-tail semantic keywords.
-- 🏷️ **Meta & Title Optimization:** Generates click-worthy titles and meta descriptions within character limits.
-- ❓ **FAQ Schema Generation:** Creates contextually relevant FAQs ready for schema markup integration.
-- 📣 **Contextual CTAs:** Designs compelling calls-to-action that align with search intent and business goals.
+- 🚀 **End-to-End Pipeline**: Complete flow from business analysis to fully written SEO blogs.
+- 🧱 **Content Clusters**: Automatically generate pillar pages and cluster topics.
+- 🎯 **Intent-Driven**: Focus on Informational, Navigational, Commercial, and Transactional intents.
+- 📍 **Local SEO**: Specialized prompts for dominating local search rankings.
+- ⛓️ **Modular Prompt Chaining**: Connect outputs of one prompt as inputs to the next.
+- 📝 **Structured Outputs**: Consistent markdown and JSON output formats.
+- 🤖 **Model Agnostic**: Works with GPT-4, Claude 3, Gemini Pro, and Llama 3.
+- 🎓 **Comprehensive Docs**: Extensive documentation on SEO best practices.
+- 📊 **Detailed Examples**: Includes a complete case study for a fictional bakery ("Frost & Flour").
+- ⚡ **Production-Ready**: Prompts designed for reliability and minimal hallucination.
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ System Architecture  
+
+The pipeline consists of 13 modular steps grouped into distinct phases: Analysis, Strategy, Content, and Finalization.
 
 ```mermaid
-flowchart TD
-    A([01. Business Analysis]) --> B([02. Keyword Intent Mapping])
-    B --> C([03. Keyword Research])
-    C --> D([04. SEO Title Generation])
-    D --> E([05. Meta Generation])
-    E --> F([06. Blog Outline])
-    F --> G([07. Long-form Blog Writing])
-    G --> H([08. FAQ Generation])
-    H --> I([09. Content Cluster])
-    I --> J([10. Internal Linking])
-    J --> K([11. Local SEO])
-    K --> L([12. CTA Generation])
-    L --> M(((13. Final SEO Blog Pack)))
-    
-    classDef step fill:#f9f9f9,stroke:#333,stroke-width:2px;
-    classDef final fill:#e1f5fe,stroke:#0288d1,stroke-width:3px;
-    class A,B,C,D,E,F,G,H,I,J,K,L step;
-    class M final;
+graph TD
+    A[Business Analysis] --> B(Strategy Phase)
+    B --> C(Content Generation Phase)
+    C --> D(Finalization Phase)
 ```
+
+![Workflow Overview](assets/seo-workflow.svg)
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
 ---
 
-## 🧠 Prompt Engineering Overview
+## 🔄 Prompt Execution Flow
 
-This repository utilizes a **Modular Prompt Chaining** approach. Rather than relying on a single monolithic prompt, the workflow is broken down into 13 specialized tasks. Each prompt acts as a discrete function, taking the output of the previous step as its input. This design drastically reduces hallucinations, maintains context over long generation cycles, and ensures each aspect of the SEO content (from meta descriptions to internal links) is handled with expert-level precision.
+This sequence shows how the User interacts with the System and AI Models to produce a complete SEO pack.
+
+```mermaid
+sequenceDiagram
+    User->>System: Provide Business Info
+    System->>Model: 01-business-analyzer
+    Model-->>System: Business Context
+    System->>Model: 03-keyword-research
+    Model-->>System: Keyword Strategy
+```
+
+![Prompt Pipeline](assets/blog-generation.svg)
+
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+
+---
+
+## 🧠 Prompt Engineering
+
+Our toolkit uses modular prompt chaining. Complex tasks are broken down into smaller, focused prompts to improve output quality and consistency.
+
+![Prompt Chaining](assets/evaluation-pipeline.svg)
+
+```mermaid
+flowchart LR
+    P1(Prompt 1) -- Output 1 --> P2(Prompt 2)
+    P2 -- Output 2 --> P3(Prompt 3)
+```
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
@@ -96,10 +101,52 @@ This repository utilizes a **Modular Prompt Chaining** approach. Rather than rel
 
 ## 📊 SEO Strategy
 
-The core SEO philosophy embedded within these prompts revolves around three pillars:
-1. **Content Clusters:** Building topical authority by organizing content into comprehensive pillar pages supported by specific cluster blogs.
-2. **Search Intent Alignment:** Ensuring every piece of content satisfies the specific informational, navigational, commercial, or transactional intent of the searcher.
-3. **Local SEO Dominance:** Integrating location-specific keywords, local landmarks, and structured data to capture high-intent local traffic (e.g., custom cakes in Gadag, Karnataka).
+The toolkit builds content clusters around pillar topics, aligning with target keyword intents and optimizing for local SEO when applicable.
+
+![Content Cluster](assets/content-cluster.svg)
+
+```mermaid
+mindmap
+  root((Pillar Content))
+    Cluster 1
+      Subtopic A
+      Subtopic B
+    Cluster 2
+      Subtopic C
+      Subtopic D
+```
+
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+
+---
+
+## 🔍 Search Intent & Keywords
+
+We target four primary intent types:
+1. **Informational**: Searching for knowledge.
+2. **Navigational**: Looking for a specific site.
+3. **Commercial**: Investigating products/services.
+4. **Transactional**: Ready to buy.
+
+![Search Intent](assets/search-intent.svg)
+
+```mermaid
+graph LR
+    I(Intent) --> Informational
+    I --> Navigational
+    I --> Commercial
+    I --> Transactional
+```
+
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+
+---
+
+## 📍 Local SEO
+
+Local SEO helps businesses like our example "Frost & Flour" capture nearby customers searching for local services and products.
+
+![Local SEO](assets/keyword-flow.svg)
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
@@ -108,12 +155,12 @@ The core SEO philosophy embedded within these prompts revolves around three pill
 ## 📁 Repository Structure
 
 ```text
-FUTURE_PE_03/
+.
 ├── .editorconfig
 ├── .gitattributes
-├── .github/
+├── .github
 │   ├── FUNDING.yml
-│   ├── ISSUE_TEMPLATE/
+│   ├── ISSUE_TEMPLATE
 │   │   ├── bug_report.md
 │   │   └── feature_request.md
 │   └── PULL_REQUEST_TEMPLATE.md
@@ -128,7 +175,7 @@ FUTURE_PE_03/
 ├── ROADMAP.md
 ├── SECURITY.md
 ├── SUPPORTED_MODELS.md
-├── assets/
+├── assets
 │   ├── banner.svg
 │   ├── blog-generation.svg
 │   ├── content-cluster.svg
@@ -139,7 +186,7 @@ FUTURE_PE_03/
 │   ├── roadmap.svg
 │   ├── search-intent.svg
 │   └── seo-workflow.svg
-├── diagrams/
+├── diagrams
 │   ├── blog-generation-workflow.md
 │   ├── content-cluster-architecture.md
 │   ├── content-lifecycle.md
@@ -150,7 +197,7 @@ FUTURE_PE_03/
 │   ├── roadmap-diagram.md
 │   ├── search-intent-flow.md
 │   └── seo-generation-pipeline.md
-├── docs/
+├── docs
 │   ├── best-practices.md
 │   ├── blog-structure.md
 │   ├── content-clusters.md
@@ -164,11 +211,11 @@ FUTURE_PE_03/
 │   ├── prompt-workflow.md
 │   ├── search-intent.md
 │   └── seo-fundamentals.md
-├── examples/
+├── examples
 │   ├── custom-business-template.md
 │   ├── frost-and-flour-walkthrough.md
 │   └── quick-start.md
-├── outputs/
+├── outputs
 │   ├── 01-business-analysis.md
 │   ├── 02-keyword-research.md
 │   ├── 03-seo-outline.md
@@ -179,7 +226,7 @@ FUTURE_PE_03/
 │   ├── 08-content-cluster.md
 │   ├── 09-local-seo-version.md
 │   └── 10-complete-seo-blog-pack.md
-└── prompts/
+└── prompts
     ├── 01-business-analyzer.md
     ├── 02-keyword-intent-mapper.md
     ├── 03-keyword-research.md
@@ -195,21 +242,18 @@ FUTURE_PE_03/
     └── 13-final-seo-blog-pack-generator.md
 ```
 
+![Repository Architecture](assets/repository-architecture.svg)
+
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
 ---
 
-## 🚀 Quick Start / Usage
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/Omkar2005494/FUTURE_PE_03.git
-   cd FUTURE_PE_03
-   ```
-2. **Select an AI Model:** Open your preferred LLM interface (e.g., ChatGPT, Claude, Gemini).
-3. **Fill the Business Template:** Use the `examples/custom-business-template.md` to define your core business details.
-4. **Execute the Pipeline:** Begin with `prompts/01-business-analyzer.md` and sequentially feed the outputs into the subsequent prompts (02 through 13).
-5. **Review and Publish:** Assemble the final content pack generated by step 13, review for brand voice, and publish to your CMS.
+## 🚀 Quick Start
+1. **Clone the repository**: `git clone https://github.com/Omkar2005494/FUTURE_PE_03`
+2. **Review documentation**: Start with `docs/seo-fundamentals.md`.
+3. **Analyze Business**: Run prompt `01-business-analyzer.md`.
+4. **Generate Strategy**: Execute keyword and cluster prompts.
+5. **Create Content**: Chain outputs into the blog writer prompt.
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
@@ -217,42 +261,44 @@ FUTURE_PE_03/
 
 ## 📋 Prompt Library
 
-All prompts are located in the [`prompts/`](prompts/) directory.
-
-| # | Name | Purpose |
-|---|---|---|
-| 01 | [Business Analyzer](prompts/01-business-analyzer.md) | Analyze business profile, audience, and USPs |
-| 02 | [Keyword Intent Mapper](prompts/02-keyword-intent-mapper.md) | Map services to search intent categories |
-| 03 | [Keyword Research](prompts/03-keyword-research.md) | Generate primary, secondary, and long-tail keywords |
-| 04 | [SEO Title Generator](prompts/04-seo-title-generator.md) | Create SEO-optimized blog titles |
-| 05 | [Meta Generator](prompts/05-meta-generator.md) | Generate meta titles and descriptions |
-| 06 | [Blog Outline Generator](prompts/06-blog-outline-generator.md) | Create H1-H3 structured outlines |
-| 07 | [Long-form Blog Writer](prompts/07-long-form-blog-writer.md) | Write 1500-2500 word SEO blog posts |
-| 08 | [FAQ Generator](prompts/08-faq-generator.md) | Generate FAQ sections with schema markup |
-| 09 | [Content Cluster Generator](prompts/09-content-cluster-generator.md) | Design pillar-cluster architecture |
-| 10 | [Internal Linking Generator](prompts/10-internal-linking-generator.md) | Recommend internal link structure |
-| 11 | [Local SEO Optimizer](prompts/11-local-seo-optimizer.md) | Adapt content for local search |
-| 12 | [CTA Generator](prompts/12-cta-generator.md) | Create contextual calls-to-action |
-| 13 | [Final SEO Blog Pack](prompts/13-final-seo-blog-pack-generator.md) | Assemble complete publishable blog pack |
+| # | Name | Purpose | File |
+|---|---|---|---|
+| 01 | Business Analyzer | Analyze business details | [Link](prompts/01-business-analyzer.md) |
+| 02 | Keyword Intent Mapper | Map keyword intent | [Link](prompts/02-keyword-intent-mapper.md) |
+| 03 | Keyword Research | Find related keywords | [Link](prompts/03-keyword-research.md) |
+| 04 | SEO Title Generator | Generate optimized titles | [Link](prompts/04-seo-title-generator.md) |
+| 05 | Meta Generator | Generate meta tags | [Link](prompts/05-meta-generator.md) |
+| 06 | Blog Outline Generator | Create structured outlines | [Link](prompts/06-blog-outline-generator.md) |
+| 07 | Long Form Blog Writer | Write complete articles | [Link](prompts/07-long-form-blog-writer.md) |
+| 08 | FAQ Generator | Generate schema-ready FAQs | [Link](prompts/08-faq-generator.md) |
+| 09 | Content Cluster Generator| Design content clusters | [Link](prompts/09-content-cluster-generator.md) |
+| 10 | Internal Linking Generator| Plan internal links | [Link](prompts/10-internal-linking-generator.md) |
+| 11 | Local SEO Optimizer | Optimize for local search | [Link](prompts/11-local-seo-optimizer.md) |
+| 12 | CTA Generator | Create compelling CTAs | [Link](prompts/12-cta-generator.md) |
+| 13 | Final SEO Blog Pack | Combine everything | [Link](prompts/13-final-seo-blog-pack-generator.md) |
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
 ---
 
-## 📄 Example Output
+## 📄 Example Outputs
 
-We have included a complete, real-world case study for **Frost & Flour**, a custom homemade cake business based in Gadag, Karnataka (offering Birthday Cakes, Anniversary Cakes, Custom Cakes, Minimal Cakes, Bento Cakes, Wedding Cakes, and Fresh Homemade Cakes). 
+Explore the "Frost & Flour" case study, featuring a comprehensive 2600+ word blog post output.
 
-Check out the [`outputs/`](outputs/) and [`examples/`](examples/) directories to see the results.
+| Step | Output | Description |
+|---|---|---|
+| 01 | [Business Analysis](outputs/01-business-analysis.md) | Bakery overview |
+| 02 | [Keyword Research](outputs/02-keyword-research.md) | Target keywords |
+| 03 | [SEO Outline](outputs/03-seo-outline.md) | Structured post outline |
+| 04 | [Meta Tags](outputs/04-meta-tags.md) | Optimized tags |
+| 05 | [Full Blog Post](outputs/05-full-blog-post.md) | The 2600+ word article |
+| 06 | [FAQ Section](outputs/06-faq-section.md) | Common questions |
+| 07 | [Internal Links](outputs/07-internal-links.md) | Linking strategy |
+| 08 | [Content Cluster](outputs/08-content-cluster.md) | Pillar and cluster ideas |
+| 09 | [Local SEO](outputs/09-local-seo-version.md) | Locally targeted version |
+| 10 | [Complete Pack](outputs/10-complete-seo-blog-pack.md) | Final package |
 
-**Key Outputs Include:**
-- Comprehensive Business Analysis
-- Advanced Keyword Research & Mapping
-- 2500+ Word High-Ranking SEO Blog Post
-- FAQ Section with proper Schema Guidelines
-- Mapped Content Cluster Architecture
-- Local SEO Optimized Version
-- The Complete Final SEO Blog Pack
+![Blog Generation](assets/blog-generation.svg)
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
@@ -260,23 +306,64 @@ Check out the [`outputs/`](outputs/) and [`examples/`](examples/) directories to
 
 ## 📚 Documentation
 
-Detailed documentation and guides are available in the [`docs/`](docs/) directory.
-
 | Document | Description |
 |---|---|
-| [SEO Fundamentals](docs/seo-fundamentals.md) | On-page, off-page, and technical SEO |
-| [Prompt Engineering](docs/prompt-engineering.md) | Techniques and principles |
-| [Search Intent](docs/search-intent.md) | Four types of search intent |
-| [Keyword Intent Mapping](docs/keyword-intent-mapping.md) | Keywords to funnel stages |
-| [Content Clusters](docs/content-clusters.md) | Pillar-cluster model |
-| [Internal Linking](docs/internal-linking.md) | Link equity and strategy |
-| [Local SEO](docs/local-seo.md) | Local search optimization |
-| [Blog Structure](docs/blog-structure.md) | Optimal blog post anatomy |
-| [Prompt Workflow](docs/prompt-workflow.md) | 13-step workflow guide |
-| [Evaluation](docs/evaluation.md) | Quality metrics and scoring |
-| [Best Practices](docs/best-practices.md) | Prompt engineering + SEO tips |
-| [Limitations](docs/limitations.md) | Known limitations |
-| [Future Improvements](docs/future-improvements.md) | Planned enhancements |
+| [Best Practices](docs/best-practices.md) | SEO best practices |
+| [Blog Structure](docs/blog-structure.md) | Ideal article formatting |
+| [Content Clusters](docs/content-clusters.md) | Pillar & cluster theory |
+| [Evaluation](docs/evaluation.md) | Assessing quality |
+| [Future Improvements](docs/future-improvements.md) | Upcoming features |
+| [Internal Linking](docs/internal-linking.md) | Link architecture |
+| [Keyword Intent](docs/keyword-intent-mapping.md) | Understanding intent |
+| [Limitations](docs/limitations.md) | Known constraints |
+| [Local SEO](docs/local-seo.md) | Local optimization |
+| [Prompt Engineering](docs/prompt-engineering.md) | Prompting strategies |
+| [Prompt Workflow](docs/prompt-workflow.md) | Step-by-step pipeline |
+| [Search Intent](docs/search-intent.md) | Intent fundamentals |
+| [SEO Fundamentals](docs/seo-fundamentals.md) | Basic SEO concepts |
+
+```mermaid
+graph TD
+    D[Documentation] --> S(Strategy)
+    D --> E(Execution)
+    D --> T(Theory)
+```
+
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+
+---
+
+## 📐 Visual Documentation
+
+### SVG Assets
+| Asset | Description |
+|---|---|
+| banner.svg | Main repository banner |
+| blog-generation.svg | Blog creation pipeline |
+| content-cluster.svg | Pillar cluster layout |
+| evaluation-pipeline.svg | Prompt evaluation flow |
+| keyword-flow.svg | Keyword mapping strategy |
+| logo.svg | Project logo |
+| repository-architecture.svg| Folder structure diagram |
+| roadmap.svg | Project roadmap visualization |
+| search-intent.svg | Intent mapping types |
+| seo-workflow.svg | End-to-end SEO process |
+
+### Mermaid Diagrams
+| Type | Files |
+|---|---|
+| Flowcharts | seo-generation-pipeline.md, search-intent-flow.md |
+| Sequences | prompt-workflow.md |
+| Mind Maps | content-cluster-architecture.md |
+| Architectures | repository-architecture.md |
+
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+
+---
+
+## 🤖 Supported Models
+
+Compatible with major LLMs (GPT-4, Claude 3, Llama 3, Gemini Pro). View full details in [SUPPORTED_MODELS.md](SUPPORTED_MODELS.md).
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
@@ -284,32 +371,25 @@ Detailed documentation and guides are available in the [`docs/`](docs/) director
 
 ## 🗺️ Roadmap
 
-We are constantly evolving this framework. Please check our [ROADMAP.md](ROADMAP.md) for details on upcoming features, prompt optimizations, and planned integrations.
+```mermaid
+timeline
+    title Project Timeline
+    Q1 2024 : Initial Release : Basic Prompts
+    Q2 2024 : Local SEO Update : Cluster Support
+    Q3 2024 : API Integration : Automation
+```
+
+![Roadmap](assets/roadmap.svg)
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 
 ---
 
 ## 🤝 Contributing
-
-We welcome contributions from prompt engineers, SEO specialists, and developers! Read our [CONTRIBUTING.md](CONTRIBUTING.md) to learn how you can submit improvements, report bugs, or request new features.
-
-<p align="right"><a href="#top">⬆️ Back to Top</a></p>
-
----
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## 📜 License
-
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-<p align="right"><a href="#top">⬆️ Back to Top</a></p>
-
----
-
 ## 🙏 Acknowledgements
-
-- The incredible open-source AI and prompt engineering communities.
-- **Frost & Flour** for serving as the foundational case study.
-- The global SEO community for continuously defining best practices in content strategy.
-
-<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+Built by Omkar2005494. Thanks to the open-source SEO and Prompt Engineering communities.

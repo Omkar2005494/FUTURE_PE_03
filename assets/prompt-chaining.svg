@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%">
+  <defs>
+    <style>
+      .card-title { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #FFFFFF; }
+      .card-text { font-family: Arial, sans-serif; font-size: 12px; fill: #8B949E; }
+      .card-val { font-family: Arial, sans-serif; font-size: 14px; fill: #FFFFFF; }
+      .arrow { fill: none; stroke: #00D4FF; stroke-width: 3; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00D4FF" />
+    </marker>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6C63FF" />
+      <stop offset="100%" stop-color="#FF6584" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="400" fill="#1A1B26"/>
+  <text x="40" y="40" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Prompt Chaining Flow</text>
+
+  <!-- Flow Line Background -->
+  <rect x="130" y="195" width="640" height="10" fill="url(#grad)" rx="5"/>
+
+  <!-- Card A -->
+  <rect x="40" y="120" width="160" height="160" rx="8" fill="#24283B" stroke="#6C63FF" stroke-width="2"/>
+  <text x="55" y="150" class="card-title">Prompt A</text>
+  <text x="55" y="180" class="card-text">Input:</text>
+  <text x="55" y="195" class="card-val">Topic Idea</text>
+  <text x="55" y="240" class="card-text">Output:</text>
+  <text x="55" y="255" class="card-val">Title &amp; Meta</text>
+
+  <!-- Arrow A->B -->
+  <path d="M200 200 L240 200" class="arrow"/>
+
+  <!-- Card B -->
+  <rect x="250" y="120" width="160" height="160" rx="8" fill="#24283B" stroke="#9A64D3" stroke-width="2"/>
+  <text x="265" y="150" class="card-title">Prompt B</text>
+  <text x="265" y="180" class="card-text">Input:</text>
+  <text x="265" y="195" class="card-val">Title &amp; Meta</text>
+  <text x="265" y="240" class="card-text">Output:</text>
+  <text x="265" y="255" class="card-val">Outline</text>
+
+  <!-- Arrow B->C -->
+  <path d="M410 200 L450 200" class="arrow"/>
+
+  <!-- Card C -->
+  <rect x="460" y="120" width="160" height="160" rx="8" fill="#24283B" stroke="#CE64AA" stroke-width="2"/>
+  <text x="475" y="150" class="card-title">Prompt C</text>
+  <text x="475" y="180" class="card-text">Input:</text>
+  <text x="475" y="195" class="card-val">Outline</text>
+  <text x="475" y="240" class="card-text">Output:</text>
+  <text x="475" y="255" class="card-val">Draft Content</text>
+
+  <!-- Arrow C->D -->
+  <path d="M620 200 L660 200" class="arrow"/>
+
+  <!-- Card D -->
+  <rect x="670" y="120" width="160" height="160" rx="8" fill="#24283B" stroke="#FF6584" stroke-width="2"/>
+  <text x="685" y="150" class="card-title">Prompt D</text>
+  <text x="685" y="180" class="card-text">Input:</text>
+  <text x="685" y="195" class="card-val">Draft Content</text>
+  <text x="685" y="240" class="card-text">Output:</text>
+  <text x="685" y="255" class="card-val">Final Article</text>
+
+</svg>

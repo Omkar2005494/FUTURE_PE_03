@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="100%" height="100%">
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #FFFFFF; }
+      .gate-text { font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #FFFFFF; text-anchor: middle; }
+      .final-text { font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #1A1B26; text-anchor: middle; }
+      .line { stroke: #30363D; stroke-width: 4; }
+    </style>
+  </defs>
+
+  <rect width="900" height="350" fill="#1A1B26"/>
+  <text x="40" y="50" class="title">Quality Assurance Pipeline</text>
+
+  <!-- Pipeline Background -->
+  <rect x="40" y="150" width="600" height="20" rx="10" fill="#30363D"/>
+
+  <!-- Gate 1 -->
+  <circle cx="90" cy="160" r="30" fill="#24283B" stroke="#3FB950" stroke-width="4"/>
+  <text x="90" y="165" fill="#3FB950" font-size="20" font-weight="bold" text-anchor="middle">✓</text>
+  <text x="90" y="220" class="gate-text">SEO Score</text>
+
+  <!-- Gate 2 -->
+  <circle cx="190" cy="160" r="30" fill="#24283B" stroke="#3FB950" stroke-width="4"/>
+  <text x="190" y="165" fill="#3FB950" font-size="20" font-weight="bold" text-anchor="middle">✓</text>
+  <text x="190" y="115" class="gate-text">Readability</text>
+
+  <!-- Gate 3 -->
+  <circle cx="290" cy="160" r="30" fill="#24283B" stroke="#3FB950" stroke-width="4"/>
+  <text x="290" y="165" fill="#3FB950" font-size="20" font-weight="bold" text-anchor="middle">✓</text>
+  <text x="290" y="220" class="gate-text">Keyword</text>
+  <text x="290" y="240" class="gate-text">Density</text>
+
+  <!-- Gate 4 -->
+  <circle cx="390" cy="160" r="30" fill="#24283B" stroke="#3FB950" stroke-width="4"/>
+  <text x="390" y="165" fill="#3FB950" font-size="20" font-weight="bold" text-anchor="middle">✓</text>
+  <text x="390" y="115" class="gate-text">Factual Acc.</text>
+
+  <!-- Gate 5 -->
+  <circle cx="490" cy="160" r="30" fill="#24283B" stroke="#3FB950" stroke-width="4"/>
+  <text x="490" y="165" fill="#3FB950" font-size="20" font-weight="bold" text-anchor="middle">✓</text>
+  <text x="490" y="220" class="gate-text">Brand Voice</text>
+
+  <!-- Gate 6 -->
+  <circle cx="590" cy="160" r="30" fill="#24283B" stroke="#3FB950" stroke-width="4"/>
+  <text x="590" y="165" fill="#3FB950" font-size="20" font-weight="bold" text-anchor="middle">✓</text>
+  <text x="590" y="115" class="gate-text">Schema Valid</text>
+
+  <!-- Output Arrow -->
+  <path d="M 640 160 L 700 160 L 700 145 L 730 160 L 700 175 L 700 160" fill="#3FB950"/>
+
+  <!-- Final Status -->
+  <rect x="730" y="120" width="140" height="80" rx="12" fill="#3FB950"/>
+  <text x="800" y="155" class="final-text">PUBLISH</text>
+  <text x="800" y="180" class="final-text">READY</text>
+
+</svg>
